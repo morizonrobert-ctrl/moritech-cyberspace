@@ -1,0 +1,903 @@
+/* ============================================
+   MORITECH CYBERSPACE - Admin Stylesheet
+   Clean, professional admin panel styles
+   ============================================ */
+
+/* ==================== ADMIN BODY ==================== */
+.admin-body {
+    background: #F1F5F9;
+    font-family: var(--font-main);
+    color: var(--dark);
+    line-height: 1.6;
+    min-height: 100vh;
+}
+
+/* ==================== ADMIN HEADER ==================== */
+.admin-header {
+    background: var(--white);
+    border-bottom: 1px solid var(--light);
+    padding: 14px 0;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: var(--shadow-sm);
+}
+
+.admin-header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.admin-header .logo {
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: var(--secondary);
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.admin-header .logo i {
+    color: var(--primary);
+}
+
+.admin-header .logo span {
+    color: var(--primary);
+}
+
+.admin-header-actions {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.admin-header-actions .admin-email {
+    font-size: 0.85rem;
+    color: var(--medium);
+}
+
+/* ==================== ADMIN LAYOUT ==================== */
+.admin-layout {
+    display: flex;
+    min-height: calc(100vh - 61px);
+}
+
+/* ==================== ADMIN SIDEBAR ==================== */
+.admin-sidebar {
+    background: var(--white);
+    width: 260px;
+    min-height: calc(100vh - 61px);
+    padding: 20px 12px;
+    box-shadow: var(--shadow-sm);
+    position: fixed;
+    left: 0;
+    top: 61px;
+    border-right: 1px solid var(--light);
+    overflow-y: auto;
+    z-index: 50;
+    transition: transform 0.3s ease;
+}
+
+.admin-sidebar .sidebar-section {
+    margin-bottom: 20px;
+}
+
+.admin-sidebar .sidebar-title {
+    font-size: 0.7rem;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--medium);
+    padding: 8px 16px 12px;
+    font-weight: 700;
+}
+
+.admin-sidebar a {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 10px 16px;
+    border-radius: var(--radius-md);
+    color: var(--medium);
+    font-size: 0.9rem;
+    font-weight: 500;
+    text-decoration: none;
+    transition: all 0.15s ease;
+    margin-bottom: 2px;
+}
+
+.admin-sidebar a i {
+    width: 20px;
+    text-align: center;
+    font-size: 1rem;
+}
+
+.admin-sidebar a:hover {
+    background: var(--off-white);
+    color: var(--dark);
+}
+
+.admin-sidebar a.active {
+    background: var(--primary-light);
+    color: var(--primary-dark);
+    font-weight: 600;
+}
+
+.admin-sidebar a .badge {
+    margin-left: auto;
+    background: var(--error);
+    color: white;
+    padding: 2px 8px;
+    border-radius: 10px;
+    font-size: 0.7rem;
+    font-weight: 600;
+    min-width: 20px;
+    text-align: center;
+}
+
+/* ==================== ADMIN CONTENT ==================== */
+.admin-content {
+    margin-left: 260px;
+    padding: 28px 32px;
+    flex: 1;
+    max-width: calc(100vw - 260px);
+}
+
+.admin-content .page-title {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--secondary);
+    margin-bottom: 6px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.admin-content .page-title i {
+    color: var(--primary);
+}
+
+.admin-content .page-subtitle {
+    color: var(--medium);
+    font-size: 0.9rem;
+    margin-bottom: 24px;
+}
+
+/* ==================== STAT CARDS ==================== */
+.stat-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+    margin-bottom: 28px;
+}
+
+.stat-card {
+    background: var(--white);
+    padding: 22px 24px;
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-sm);
+    border: 1px solid var(--light);
+    transition: all 0.2s ease;
+}
+
+.stat-card:hover {
+    box-shadow: var(--shadow-md);
+    border-color: var(--primary);
+    transform: translateY(-2px);
+}
+
+.stat-card h3 {
+    font-size: 2rem;
+    font-weight: 800;
+    color: var(--primary-dark);
+    margin: 0 0 4px 0;
+    line-height: 1;
+}
+
+.stat-card p {
+    font-size: 0.85rem;
+    color: var(--medium);
+    margin: 0;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.stat-card .stat-icon {
+    font-size: 1.3rem;
+}
+
+.stat-card .stat-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    padding: 3px 10px;
+    border-radius: var(--radius-full);
+    font-size: 0.7rem;
+    font-weight: 600;
+    margin-top: 8px;
+}
+
+/* ==================== ADMIN CARDS ==================== */
+.admin-card {
+    background: var(--white);
+    border-radius: var(--radius-lg);
+    padding: 24px;
+    box-shadow: var(--shadow-sm);
+    margin-bottom: 24px;
+    border: 1px solid var(--light);
+}
+
+.admin-card .card-title {
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: var(--secondary);
+    margin-bottom: 20px;
+    padding-bottom: 16px;
+    border-bottom: 1px solid var(--light);
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.admin-card .card-title i {
+    color: var(--primary);
+}
+
+/* ==================== ADMIN TABLES ==================== */
+.admin-table-wrapper {
+    overflow-x: auto;
+}
+
+.admin-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.9rem;
+}
+
+.admin-table thead th {
+    background: var(--off-white);
+    padding: 12px 16px;
+    text-align: left;
+    font-weight: 600;
+    color: var(--secondary);
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    border-bottom: 2px solid var(--light);
+    white-space: nowrap;
+}
+
+.admin-table tbody td {
+    padding: 12px 16px;
+    border-bottom: 1px solid var(--light);
+    color: var(--dark);
+}
+
+.admin-table tbody tr:hover {
+    background: var(--off-white);
+}
+
+.admin-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+/* ==================== FORMS ==================== */
+.admin-form .form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+}
+
+.admin-form .form-group {
+    margin-bottom: 18px;
+}
+
+.admin-form label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 6px;
+    color: var(--secondary);
+    font-size: 0.85rem;
+}
+
+.admin-form label i {
+    color: var(--primary);
+    width: 18px;
+}
+
+.admin-form input[type="text"],
+.admin-form input[type="email"],
+.admin-form input[type="url"],
+.admin-form input[type="number"],
+.admin-form input[type="password"],
+.admin-form input[type="tel"],
+.admin-form select,
+.admin-form textarea {
+    width: 100%;
+    padding: 10px 14px;
+    border: 2px solid var(--light);
+    border-radius: var(--radius-md);
+    font-family: var(--font-main);
+    font-size: 0.9rem;
+    color: var(--dark);
+    background: var(--white);
+    transition: all 0.15s ease;
+}
+
+.admin-form input:focus,
+.admin-form select:focus,
+.admin-form textarea:focus {
+    outline: none;
+    border-color: var(--primary);
+    box-shadow: 0 0 0 3px var(--primary-light);
+}
+
+.admin-form textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+.admin-form select {
+    cursor: pointer;
+}
+
+.admin-form .form-hint {
+    font-size: 0.78rem;
+    color: var(--medium);
+    margin-top: 4px;
+}
+
+.admin-form .form-actions {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+    flex-wrap: wrap;
+    margin-top: 20px;
+    padding-top: 20px;
+    border-top: 1px solid var(--light);
+}
+
+/* ==================== BUTTONS (Admin) ==================== */
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    padding: 10px 22px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    font-family: var(--font-main);
+    border: 2px solid transparent;
+    border-radius: var(--radius-full);
+    cursor: pointer;
+    transition: all 0.2s ease;
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+.btn-primary {
+    background: var(--primary);
+    color: var(--white);
+    border-color: var(--primary);
+}
+
+.btn-primary:hover {
+    background: var(--primary-hover);
+    border-color: var(--primary-hover);
+    transform: translateY(-1px);
+    box-shadow: var(--shadow-md);
+}
+
+.btn-secondary {
+    background: var(--secondary);
+    color: var(--white);
+    border-color: var(--secondary);
+}
+
+.btn-secondary:hover {
+    background: var(--secondary-light);
+    transform: translateY(-1px);
+    box-shadow: var(--shadow-md);
+}
+
+.btn-outline {
+    background: transparent;
+    color: var(--secondary);
+    border-color: var(--light);
+}
+
+.btn-outline:hover {
+    background: var(--secondary);
+    color: var(--white);
+    border-color: var(--secondary);
+}
+
+.btn-danger {
+    background: transparent;
+    color: var(--error);
+    border-color: var(--error);
+}
+
+.btn-danger:hover {
+    background: var(--error);
+    color: var(--white);
+}
+
+.btn-success {
+    background: var(--success);
+    color: var(--white);
+    border-color: var(--success);
+}
+
+.btn-success:hover {
+    background: #059669;
+}
+
+.btn-whatsapp {
+    background: #25D366;
+    color: var(--white);
+    border-color: #25D366;
+}
+
+.btn-whatsapp:hover {
+    background: #1DA851;
+    border-color: #1DA851;
+}
+
+.btn-sm {
+    padding: 6px 14px;
+    font-size: 0.8rem;
+}
+
+.btn-lg {
+    padding: 14px 32px;
+    font-size: 1rem;
+}
+
+.btn-block {
+    display: flex;
+    width: 100%;
+}
+
+.btn:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+    transform: none !important;
+}
+
+/* ==================== ALERTS ==================== */
+.alert {
+    padding: 12px 16px;
+    border-radius: var(--radius-md);
+    margin-bottom: 18px;
+    font-size: 0.9rem;
+    display: none;
+    font-weight: 500;
+    border: 1px solid transparent;
+}
+
+.alert.show {
+    display: block;
+    animation: slideDown 0.3s ease;
+}
+
+.alert-success {
+    background: var(--success-light);
+    color: #065F46;
+    border-color: #A7F3D0;
+}
+
+.alert-error {
+    background: var(--error-light);
+    color: var(--error);
+    border-color: #FECACA;
+}
+
+.alert-info {
+    background: #DBEAFE;
+    color: #1E40AF;
+    border-color: #BFDBFE;
+}
+
+.alert-warning {
+    background: #FEF3C7;
+    color: #92400E;
+    border-color: #FDE68A;
+}
+
+@keyframes slideDown {
+    from { opacity: 0; transform: translateY(-10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* ==================== BADGES ==================== */
+.badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    padding: 4px 12px;
+    border-radius: var(--radius-full);
+    font-size: 0.75rem;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.badge-success {
+    background: #D1FAE5;
+    color: #065F46;
+}
+
+.badge-danger {
+    background: #FEE2E2;
+    color: #991B1B;
+}
+
+.badge-info {
+    background: #DBEAFE;
+    color: #1E40AF;
+}
+
+.badge-warning {
+    background: #FEF3C7;
+    color: #92400E;
+}
+
+.badge-primary {
+    background: var(--primary-light);
+    color: var(--primary-dark);
+}
+
+/* ==================== MODALS ==================== */
+.admin-modal-overlay {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(15, 23, 42, 0.6);
+    z-index: 9999;
+    align-items: center;
+    justify-content: center;
+    backdrop-filter: blur(4px);
+}
+
+.admin-modal-overlay.show {
+    display: flex;
+}
+
+.admin-modal {
+    background: var(--white);
+    border-radius: var(--radius-xl);
+    padding: 32px;
+    width: 100%;
+    max-width: 500px;
+    box-shadow: var(--shadow-xl);
+    animation: modalSlideIn 0.3s ease;
+}
+
+@keyframes modalSlideIn {
+    from { opacity: 0; transform: translateY(-20px) scale(0.95); }
+    to { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+.admin-modal h3 {
+    margin-bottom: 20px;
+}
+
+.admin-modal .modal-actions {
+    display: flex;
+    gap: 10px;
+    justify-content: flex-end;
+    margin-top: 24px;
+}
+
+/* ==================== CHARTS & BARS ==================== */
+.chart-bar {
+    display: inline-block;
+    height: 20px;
+    border-radius: 4px;
+    min-width: 4px;
+    transition: width 0.5s ease;
+}
+
+.chart-bar-teal {
+    background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+}
+
+.chart-bar-green {
+    background: linear-gradient(135deg, #25D366, #1DA851);
+}
+
+.chart-bar-blue {
+    background: linear-gradient(135deg, #3B82F6, #1D4ED8);
+}
+
+/* ==================== PAGE BADGE ==================== */
+.page-badge {
+    display: inline-block;
+    padding: 3px 10px;
+    background: var(--off-white);
+    border-radius: 4px;
+    font-size: 0.8rem;
+    font-family: 'SF Mono', 'Consolas', monospace;
+    color: var(--secondary);
+    border: 1px solid var(--light);
+}
+
+/* ==================== EMPTY STATES ==================== */
+.empty-state {
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.empty-state i {
+    font-size: 3.5rem;
+    color: var(--light);
+    display: block;
+    margin-bottom: 16px;
+}
+
+.empty-state h3 {
+    color: var(--secondary);
+    margin-bottom: 8px;
+}
+
+.empty-state p {
+    color: var(--medium);
+    font-size: 0.9rem;
+    max-width: 400px;
+    margin: 0 auto 20px;
+}
+
+/* ==================== LOADING SPINNER ==================== */
+.spinner {
+    display: inline-block;
+    width: 20px;
+    height: 20px;
+    border: 3px solid rgba(255, 255, 255, 0.3);
+    border-top-color: var(--white);
+    border-radius: 50%;
+    animation: spin 0.6s linear infinite;
+}
+
+.spinner-dark {
+    border-color: rgba(15, 23, 42, 0.1);
+    border-top-color: var(--primary);
+}
+
+@keyframes spin {
+    to { transform: rotate(360deg); }
+}
+
+.btn-loading {
+    pointer-events: none;
+    opacity: 0.7;
+}
+
+.btn-loading .btn-text {
+    display: none;
+}
+
+.btn-loading .spinner {
+    display: inline-block;
+}
+
+/* ==================== INQUIRY CARDS ==================== */
+.inquiry-card {
+    background: var(--white);
+    border-radius: var(--radius-lg);
+    padding: 20px 24px;
+    margin-bottom: 16px;
+    box-shadow: var(--shadow-sm);
+    border: 1px solid var(--light);
+    transition: all 0.2s ease;
+    position: relative;
+}
+
+.inquiry-card:hover {
+    box-shadow: var(--shadow-md);
+}
+
+.inquiry-card.unread {
+    border-left: 4px solid var(--error);
+    background: #FFFBFB;
+}
+
+.inquiry-card.read {
+    border-left: 4px solid var(--light);
+    opacity: 0.85;
+}
+
+.inquiry-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 12px;
+}
+
+.inquiry-meta {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    flex-wrap: wrap;
+}
+
+.inquiry-meta-item {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 0.85rem;
+    color: var(--medium);
+}
+
+.inquiry-message {
+    background: var(--off-white);
+    padding: 16px;
+    border-radius: var(--radius-md);
+    margin: 12px 0;
+    font-size: 0.95rem;
+    line-height: 1.6;
+    color: var(--dark);
+}
+
+.inquiry-actions {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+/* ==================== TABS ==================== */
+.admin-tabs {
+    display: flex;
+    gap: 4px;
+    background: var(--off-white);
+    padding: 4px;
+    border-radius: var(--radius-full);
+    margin-bottom: 24px;
+    width: fit-content;
+}
+
+.admin-tab {
+    padding: 8px 20px;
+    border-radius: var(--radius-full);
+    font-size: 0.9rem;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.15s ease;
+    border: none;
+    background: transparent;
+    color: var(--medium);
+    font-family: var(--font-main);
+}
+
+.admin-tab:hover {
+    color: var(--dark);
+}
+
+.admin-tab.active {
+    background: var(--white);
+    color: var(--secondary);
+    box-shadow: var(--shadow-sm);
+    font-weight: 600;
+}
+
+/* ==================== RESPONSIVE ==================== */
+@media (max-width: 1024px) {
+    .admin-sidebar {
+        width: 220px;
+    }
+    .admin-content {
+        margin-left: 220px;
+        max-width: calc(100vw - 220px);
+        padding: 24px;
+    }
+    .admin-form .form-row {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 768px) {
+    .admin-sidebar {
+        transform: translateX(-100%);
+        width: 260px;
+        z-index: 200;
+        top: 0;
+        min-height: 100vh;
+        padding-top: 70px;
+    }
+    
+    .admin-sidebar.show {
+        transform: translateX(0);
+    }
+    
+    .admin-content {
+        margin-left: 0;
+        max-width: 100%;
+        padding: 20px;
+    }
+    
+    .stat-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+    
+    .admin-header .admin-email {
+        display: none;
+    }
+}
+
+@media (max-width: 480px) {
+    .stat-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .admin-content {
+        padding: 16px;
+    }
+    
+    .admin-card {
+        padding: 16px;
+    }
+    
+    .inquiry-actions {
+        flex-direction: column;
+    }
+    
+    .inquiry-actions .btn {
+        width: 100%;
+    }
+}
+
+/* ==================== UTILITY CLASSES ==================== */
+.text-center { text-align: center; }
+.text-right { text-align: right; }
+.text-muted { color: var(--medium); }
+.text-primary { color: var(--primary); }
+.text-success { color: var(--success); }
+.text-danger { color: var(--error); }
+.text-sm { font-size: 0.85rem; }
+.text-xs { font-size: 0.75rem; }
+.font-bold { font-weight: 700; }
+.mt-0 { margin-top: 0; }
+.mt-2 { margin-top: 8px; }
+.mt-4 { margin-top: 16px; }
+.mt-6 { margin-top: 24px; }
+.mb-0 { margin-bottom: 0; }
+.mb-2 { margin-bottom: 8px; }
+.mb-4 { margin-bottom: 16px; }
+.mb-6 { margin-bottom: 24px; }
+.flex { display: flex; }
+.flex-wrap { flex-wrap: wrap; }
+.items-center { align-items: center; }
+.justify-between { justify-content: space-between; }
+.gap-2 { gap: 8px; }
+.gap-4 { gap: 16px; }
+.gap-6 { gap: 24px; }
+.w-full { width: 100%; }
+.truncate { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+
+/* ==================== PRINT STYLES ==================== */
+@media print {
+    .admin-sidebar,
+    .admin-header,
+    .inquiry-actions,
+    .btn {
+        display: none !important;
+    }
+    
+    .admin-content {
+        margin-left: 0;
+        max-width: 100%;
+        padding: 0;
+    }
+    
+    .admin-card {
+        box-shadow: none;
+        border: 1px solid #ddd;
+        break-inside: avoid;
+    }
+}

@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /core/
+Disallow: /templates/
+Disallow: /api/
+Disallow: /static/js/
+Sitemap: https://moritech.co.ke/sitemap.xml
